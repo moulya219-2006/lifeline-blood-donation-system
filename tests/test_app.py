@@ -18,7 +18,7 @@ def client():
 def test_dashboard_loads(client):
     response = client.get("/")
     assert response.status_code == 200
-    assert b"Dashboard overview" in response.data
+    assert b'NETWORK OVERVIEW' in response.data
 
 def test_donor_registration(client):
     response = client.post("/donors/new", data={
