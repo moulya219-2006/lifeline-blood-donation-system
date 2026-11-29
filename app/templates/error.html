@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block heading %}Something went wrong{% endblock %}{% block content %}<section class="surface p-4"><h2>We couldn't complete that action.</h2><p>Please return to the dashboard and try again.</p><a class="btn btn-danger" href="{{ url_for('main.dashboard') }}">Back to dashboard</a></section>{% endblock %}
