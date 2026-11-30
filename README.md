@@ -133,3 +133,4 @@ Cloud_Blood_Donation_System/
 - This is an academic demo, not a production medical system. Before real-world use, add authentication and role permissions, CSRF protection, audit logging, encrypted transport, privacy controls, backups, and professional donor eligibility/medical screening workflows.
 
 \n## Optional dashboard demo data\nRun `python seed_demo.py` to add fictional sample records for a populated preview. It only runs when the donor table is empty. These are fake contacts; never use them for real blood requests.\n\nOpen the inner `Cloud_Blood_Donation_System` folder in VS Code (the folder containing `requirements.txt` and `run.py`). SQLite is used by default, so MySQL is not required for your first local run. The project is an academic demonstration, not a clinical blood-bank system.\n
+LifeLine Cloud Deployment Verified.
